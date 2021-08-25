@@ -1,1 +1,1 @@
-links her
+[Microsofts take på forskellige arkitekturer, deriblandt OKs foretrukne (Clean architecture)](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures)
