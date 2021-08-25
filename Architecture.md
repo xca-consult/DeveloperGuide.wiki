@@ -1,1 +1,1 @@
-[Microsofts take på forskellige arkitekturer, deriblandt OKs foretrukne (Clean architecture)](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures)
+[Microsofts take on different architecture styles, amongst others hexagonal or onion architecture](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures)
